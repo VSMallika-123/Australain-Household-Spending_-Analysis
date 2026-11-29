@@ -3,6 +3,9 @@ Project overview
 This project analyses Australian household spending from January 2025 to September 2026 using the Australian Bureau of Statistics (ABS) Monthly Household Spending Indicator. The aim is to compare spending patterns across time, categories and geography, with a specific focus on Australia versus New South Wales (NSW).
 
 An Excel dashboard combines summary metrics, PivotTables, charts and documented business insights. January–September 2026 is compared with January–September 2025 for like-for-like year-to-date comparisons.
+## Dashboard Preview
+
+![Dashboard Preview](dashboard_screenshot.png)
 Tools and techniques
 - Microsoft Excel: formulas, structured tables, PivotTables, charts and dashboard design
 - Data preparation: date fields, category aggregation and reconciliation checks
@@ -51,5 +54,6 @@ How to explore the project
 1. Download and open the .xlsx workbook in Microsoft Excel.
 2. Open the Dashboard worksheet to view the five charts, KPIs and insights.
 3. Explore Spending_Analysis, Category_Analysis, Category_Summary, NSW_Analysis and NSW_Pivot for calculations and supporting tables.
+   
 Author
 Sri Mallika Vankayala — Data Analytics Portfolio
